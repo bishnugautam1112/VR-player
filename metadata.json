@@ -1,0 +1,5 @@
+{
+  "name": "CineVR - Ultimate Mobile VR Cinema",
+  "description": "A high-performance web-based VR video player. Turn your mobile phone into a personal IMAX theater with support for local files, streaming URLs, and immersive stereoscopic 3D environments.",
+  "requestFramePermissions": []
+}
